@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.12.01",
-  "updated": "2026-12-01",
+  "version": "2026.12.02",
+  "updated": "2026-12-02",
   "note": "Créations de la communauté (CONFIDENTIAL), non officielles. Visibles uniquement dans les armées où la case CONFIDENTIAL est cochée."
  },
  "blocs": [
@@ -1713,9 +1713,7 @@
      "name": "Sailor Bomb",
      "count": 2,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -1737,9 +1735,7 @@
      "name": "Twin Sailor Bomb",
      "count": 1,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "DB/1",
       "DB/1",
@@ -1815,9 +1811,7 @@
      "name": "Sailor Bomb",
      "count": 1,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -1839,9 +1833,7 @@
      "name": "Twin Sailor Bomb",
      "count": 1,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "DB/1",
       "DB/1",
@@ -1916,9 +1908,7 @@
      "name": "Sailor Bomb",
      "count": 2,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -2010,9 +2000,7 @@
      "name": "Sailor Bomb",
      "count": 1,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -2034,9 +2022,7 @@
      "name": "Twin Sailor Bomb",
      "count": 1,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "DB/1",
       "DB/1",
@@ -2117,9 +2103,7 @@
      "name": "Sailor Bomb",
      "count": 2,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -2200,9 +2184,7 @@
      "name": "Sailor Bomb",
      "count": 2,
      "range": "C",
-     "specials": [
-      "Flame"
-     ],
+     "specials": [],
      "vsInfantry": [
       "B/1",
       "B/1",
@@ -2936,7 +2918,6 @@
      "count": 2,
      "range": 4,
      "specials": [
-      "Flame",
       "Death Ray"
      ],
      "vsInfantry": [
@@ -3192,6 +3173,212 @@
    ],
    "author": "Ammo Drop (Day Falls)",
    "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--mythos--l-b-des-dunes-sanglantes",
+   "name": "Lébé des Dunes Sanglantes",
+   "subtitle": "Sacred Dawn",
+   "bloc": "Mythos",
+   "type": "hero",
+   "faction": null,
+   "cost": 9,
+   "health": 4,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [
+    "Fanatical",
+    "Blood Sacrifice",
+    "Dust Devil"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Bâton de Sang",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    },
+    {
+     "name": "Dust Devil",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Cutting"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": [],
+     "ammo": 1
+    }
+   ],
+   "author": "Ammo Drop (Sacred Dawn)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--mythos--al-mazhar-void-s-voice",
+   "name": "Al-Mazhar, Void's Voice",
+   "subtitle": "Amir Al-Mazhar, Sacred Dawn",
+   "bloc": "Mythos",
+   "type": "hero",
+   "faction": null,
+   "cost": 9,
+   "health": 4,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [
+    "Fanatical",
+    "Void Ritual"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Kora",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    },
+    {
+     "name": "Tentacles",
+     "count": 2,
+     "range": "C",
+     "specials": [
+      "Grapple",
+      "Devour"
+     ],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    },
+    {
+     "name": "Void",
+     "count": 1,
+     "range": "U",
+     "specials": [],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "B/AK",
+      "B/AK",
+      "B/2",
+      "B/2",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsAircraft": [
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "ammo": 1
+    }
+   ],
+   "author": "Ammo Drop (Sacred Dawn)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--mythos--ibn-alhazared-the-deathshade",
+   "name": "Ibn Alhazared, The Deathshade",
+   "subtitle": "Sacred Dawn, 2+2 Health (rider + camel)",
+   "bloc": "Mythos",
+   "type": "hero",
+   "faction": null,
+   "cost": 8,
+   "health": 4,
+   "move": 2,
+   "march": 5,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Loner",
+    "Fanatical"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Sniper Rifle",
+     "count": 1,
+     "range": 8,
+     "specials": [
+      "Expert",
+      "Sniper"
+     ],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/2",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Pistol",
+     "count": 1,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Barrels",
+     "count": 1,
+     "range": 2,
+     "specials": [
+      "Mystical Water"
+     ],
+     "vsInfantry": [],
+     "vsVehicle": [],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Sacred Dawn)",
+   "approved": "2026-12-01"
   }
  ],
  "platoons": [],
@@ -3216,6 +3403,10 @@
   "Cultist Command": "This Unit may take Special Actions with its Officer, Medic or Mechanic on Cultist Units.",
   "Abyss Choir": "Once per Turn, choose a valid friendly Creature within Range 6 and roll one die. On a success, it may be reactivated.",
   "Blast": "Targets hit by this weapon do not benefit from Cover Saves.",
-  "Radiant Tongue": "When a model suffers Damage from this weapon, it may not use Skills that allow it to cancel, ignore, reduce, or transfer that Damage. Normal Save rolls are not modified by this Skill."
+  "Radiant Tongue": "When a model suffers Damage from this weapon, it may not use Skills that allow it to cancel, ignore, reduce, or transfer that Damage. Normal Save rolls are not modified by this Skill.",
+  "Blood Sacrifice": "Spend 1 Action to Sacrifice a non-heroic allied infantry miniature within 2 squares. Remove it from play and choose: remove a negative status from a Unit within 2 squares, or grant a Unit within 2 squares an Inject Stimulants.",
+  "Dust Devil": "Once per game, spend 1 Action and Sacrifice a non-heroic allied infantry miniature within 2 squares, removing it from play, to summon a Dust Devil on 1 square in the line of fire. The Dust Devil acts as a smoke screen, and any Units entering its space suffer a Close Combat Attack. It remains on the field until the end of the next round.",
+  "Void Ritual": "Once per game, the Character can spend 2 Action Points to open a dimensional portal at any point within their Line of Sight. All Units in a 4-square area from that point take Damage, and the Character becomes Stunned because of the mystical energy used.",
+  "Mystical Water": "Can take a free follow me special action once per turn. All friendly infantry units with infantry armor 1 or 2 within range 2 (20 cm or 8\") and in line of sight roll a die. On a Mythos result they take an immediate move action with a move rating of 2."
  }
 }
