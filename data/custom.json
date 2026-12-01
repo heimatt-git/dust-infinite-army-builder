@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.10.17",
-  "updated": "2026-10-17",
+  "version": "2026.12.01",
+  "updated": "2026-12-01",
   "note": "Créations de la communauté (CONFIDENTIAL), non officielles. Visibles uniquement dans les armées où la case CONFIDENTIAL est cochée."
  },
  "blocs": [
@@ -16,6 +16,22 @@
      "id": "conf-vrill-faction",
      "name": "Vrill",
      "author": "L'Heure du Loir"
+    }
+   ]
+  },
+  {
+   "id": "conf-day-falls",
+   "name": "Day Falls",
+   "nameEn": "Day Falls",
+   "color": "#4f6b3a",
+   "author": "Ammo Drop (Day Falls)",
+   "description": "Original faction by Ammo Drop (© Ammo Drop 2026), playable in DUST 1947. Not official DUST material.",
+   "factions": [
+    {
+     "id": "conf-dagon-cult",
+     "name": "Dagon Cult",
+     "author": "Ammo Drop (Day Falls)",
+     "description": "Hybrid sailors, Brood Maidens and Deep Ones of the Dagon Cult."
     }
    ]
   }
@@ -1640,10 +1656,1566 @@
    ],
    "author": "Hirtzel's Workshop",
    "approved": "2026-10-17"
+  },
+  {
+   "id": "conf--day-falls--hybrid-boarders-squad",
+   "name": "Hybrid Boarders Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [
+    "Assault"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 3,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Boarding gun",
+     "count": 1,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "10/1",
+      "8/1",
+      "5/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "4/1",
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 2,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Sailor Bomb",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "DB/1",
+      "DB/1",
+      "DB/1",
+      "DB/1"
+     ],
+     "vsVehicle": [
+      "2/AK",
+      "2/AK",
+      "2/3",
+      "2/3",
+      "2/2",
+      "2/2",
+      "2/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--hybrid-pressgang-squad",
+   "name": "Hybrid Pressgang Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 2,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Boarding gun",
+     "count": 1,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "10/1",
+      "8/1",
+      "5/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "4/1",
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Sailor Bomb",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "DB/1",
+      "DB/1",
+      "DB/1",
+      "DB/1"
+     ],
+     "vsVehicle": [
+      "2/AK",
+      "2/AK",
+      "2/3",
+      "2/3",
+      "2/2",
+      "2/2",
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Harpoon Netgun",
+     "count": 1,
+     "range": 2,
+     "specials": [
+      "Binding"
+     ],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--hybrid-whalers-squad",
+   "name": "Hybrid Whalers Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 9,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 3,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 2,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Harpoon Netgun",
+     "count": 2,
+     "range": 2,
+     "specials": [
+      "Binding"
+     ],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--hybrid-gunners-squad",
+   "name": "Hybrid Gunners Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 2,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Boarding gun",
+     "count": 1,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "10/1",
+      "8/1",
+      "5/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "4/1",
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Twin Sailor Bomb",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "DB/1",
+      "DB/1",
+      "DB/1",
+      "DB/1"
+     ],
+     "vsVehicle": [
+      "2/AK",
+      "2/AK",
+      "2/3",
+      "2/3",
+      "2/2",
+      "2/2",
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Bombard",
+     "count": 1,
+     "range": 3,
+     "specials": [
+      "Blast"
+     ],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--hybrid-bombard-squad",
+   "name": "Hybrid Bombard Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 9,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 3,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 2,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Bombard",
+     "count": 2,
+     "range": 3,
+     "specials": [
+      "Blast"
+     ],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--hybrid-wreckers-squad",
+   "name": "Hybrid Wreckers Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 9,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Boarding gun",
+     "count": 3,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Sailor Bomb",
+     "count": 2,
+     "range": "C",
+     "specials": [
+      "Flame"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/AK",
+      "1/AK",
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Bombard",
+     "count": 1,
+     "range": 3,
+     "specials": [
+      "Blast"
+     ],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/3",
+      "1/3",
+      "1/2",
+      "1/2",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Harpoon Netgun",
+     "count": 1,
+     "range": 2,
+     "specials": [
+      "Binding"
+     ],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-acolytes-squad",
+   "name": "Brood Maidens Acolytes Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 4,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 5,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-votaries-squad",
+   "name": "Brood Maidens Votaries Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 5,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 4,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Anti-tank rifle",
+     "count": 1,
+     "range": 8,
+     "specials": [],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-devotees-squad",
+   "name": "Brood Maidens Devotees Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 7,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 3,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Anti-tank rifle",
+     "count": 2,
+     "range": 8,
+     "specials": [],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-profaned-squad",
+   "name": "Brood Maidens Profaned Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 5,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 4,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Great War LMG",
+     "count": 1,
+     "range": 6,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "2/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-zealots-squad",
+   "name": "Brood Maidens Zealots Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 7,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 3,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Great War LMG",
+     "count": 2,
+     "range": 6,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "2/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--brood-maidens-defiled-squad",
+   "name": "Brood Maidens Defiled Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 7,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 1,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 3,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Great War LMG",
+     "count": 1,
+     "range": 6,
+     "specials": [],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "3/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "2/1"
+     ]
+    },
+    {
+     "name": "Anti-tank rifle",
+     "count": 1,
+     "range": 8,
+     "specials": [],
+     "vsInfantry": [
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--cult-trooper-line-squad",
+   "name": "Cult Trooper Line Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 5,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Abryss 49 Rifle",
+     "count": 5,
+     "range": 5,
+     "specials": [
+      "Radiant Tongue"
+     ],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1",
+      "1/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--cult-trooper-doom-squad",
+   "name": "Cult Trooper Doom Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 6,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Abryss 49 Rifle",
+     "count": 4,
+     "range": 5,
+     "specials": [
+      "Radiant Tongue"
+     ],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1",
+      "1/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Brine Spitter LMG",
+     "count": 1,
+     "range": 6,
+     "specials": [
+      "Radiant Tongue"
+     ],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "4/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "4/1",
+      "2/1",
+      "2/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "2/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--cult-trooper-havoc-squad",
+   "name": "Cult Trooper Havoc Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Abryss 49 Rifle",
+     "count": 3,
+     "range": 5,
+     "specials": [
+      "Radiant Tongue"
+     ],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1",
+      "1/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Brine Spitter LMG",
+     "count": 2,
+     "range": 6,
+     "specials": [
+      "Radiant Tongue"
+     ],
+     "vsInfantry": [
+      "6/1",
+      "5/1",
+      "4/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "4/1",
+      "2/1",
+      "2/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "2/1"
+     ]
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--cult-trooper-hq-squad",
+   "name": "Cult Trooper HQ Squad",
+   "subtitle": "Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 9,
+   "health": null,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Cultist Command",
+    "Abyss Choir"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "SMG MP28",
+     "count": 2,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "4/1",
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": [
+      "2/1",
+      "1/1"
+     ]
+    },
+    {
+     "name": "Pistol",
+     "count": 1,
+     "range": 2,
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [
+      "2/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Ritual Dagger",
+     "count": 2,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "1/1"
+     ],
+     "vsVehicle": [],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--deep-one-brood",
+   "name": "Deep One Brood",
+   "subtitle": "Sigma Class, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "infantry",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": null,
+   "move": 3,
+   "march": 5,
+   "armor": 4,
+   "capturable": false,
+   "skills": [
+    "Assault",
+    "Inhuman",
+    "Amphibious",
+    "Aberrant Creature"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Claws & Maw",
+     "count": 3,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "2/3",
+      "2/3",
+      "2/3",
+      "2/3",
+      "2/3",
+      "2/3",
+      "2/3"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--the-abyss-doctor",
+   "name": "The Abyss Doctor",
+   "subtitle": "Genetic Architect Konrad Weiss, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "hero",
+   "faction": "conf-dagon-cult",
+   "cost": 12,
+   "health": 4,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Inhuman",
+    "Calculated Foresight",
+    "Negative Aura",
+    "Psychic Manipulation"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Twin Turret",
+     "count": 2,
+     "range": 4,
+     "specials": [
+      "Flame",
+      "Death Ray"
+     ],
+     "vsInfantry": [
+      "B/1",
+      "B/1",
+      "B/1",
+      "B/1"
+     ],
+     "vsVehicle": [
+      "1/2",
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Claw",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "2/2",
+      "2/2",
+      "2/2",
+      "2/2",
+      "2/2",
+      "2/2",
+      "2/2"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--zarnakh",
+   "name": "Zarnakh",
+   "subtitle": "General Roderich Stahl, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "hero",
+   "faction": "conf-dagon-cult",
+   "cost": 10,
+   "health": 6,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Command",
+    "Inhuman",
+    "Abyss General",
+    "Killing Instinct"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Heavy Pistol",
+     "count": 1,
+     "range": 3,
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "2/2",
+      "2/2",
+      "1/1",
+      "1/1"
+     ],
+     "vsAircraft": []
+    },
+    {
+     "name": "Vorr' Kaahl",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--zhul-gar",
+   "name": "Zhul'Gar",
+   "subtitle": "High Priest, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "hero",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": 5,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Inhuman",
+    "Deep Chant",
+    "Offering Rite"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Dagon's Fang",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "3/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsVehicle": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--sister-mother-naamah",
+   "name": "Sister-Mother Naamah",
+   "subtitle": "Hybrid Sister-Mother, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "hero",
+   "faction": "conf-dagon-cult",
+   "cost": 6,
+   "health": 5,
+   "move": 2,
+   "march": 4,
+   "armor": 2,
+   "capturable": false,
+   "skills": [
+    "Inhuman",
+    "Amphibious",
+    "Deep Chant",
+    "Killing Instinct"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Trident",
+     "count": 1,
+     "range": "C",
+     "specials": [
+      "Mastery",
+      "Binding"
+     ],
+     "vsInfantry": [
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1",
+      "2/1"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
+  },
+  {
+   "id": "conf--day-falls--deep-one-spawn",
+   "name": "Deep One Spawn",
+   "subtitle": "Alpha Class, Dagon Cult",
+   "bloc": "conf-day-falls",
+   "type": "hero",
+   "faction": "conf-dagon-cult",
+   "cost": 8,
+   "health": 6,
+   "move": 3,
+   "march": 5,
+   "armor": 4,
+   "capturable": false,
+   "skills": [
+    "Assault",
+    "Inhuman",
+    "Amphibious",
+    "Aberrant Creature",
+    "Ravenous",
+    "Fervor"
+   ],
+   "customSkills": [],
+   "weapons": [
+    {
+     "name": "Claws & Maw",
+     "count": 1,
+     "range": "C",
+     "specials": [],
+     "vsInfantry": [
+      "3/1",
+      "3/1",
+      "3/1",
+      "3/1"
+     ],
+     "vsVehicle": [
+      "2/4",
+      "2/4",
+      "2/4",
+      "2/4",
+      "2/4",
+      "2/4",
+      "2/4"
+     ],
+     "vsAircraft": []
+    }
+   ],
+   "author": "Ammo Drop (Day Falls)",
+   "approved": "2026-12-01"
   }
  ],
  "platoons": [],
  "skills": {
-  "Refractor Shield": "A Unit with this Skill always passes Infantry Saves on dice_shield as well as dice_block. Roll one die for each point of Damage the Unit takes in Close Combat, negating one point for each dice_block rolled."
+  "Refractor Shield": "A Unit with this Skill always passes Infantry Saves on dice_shield as well as dice_block. Roll one die for each point of Damage the Unit takes in Close Combat, negating one point for each dice_block rolled.",
+  "Assault": "This Unit may make a Close-Combat Attack immediately after a March Move.",
+  "Inhuman": "The attacker must re-roll all successful Hit rolls against this Unit.",
+  "Aberrant Creature": "This Unit is never the target of Command Squad, Officer or Medic Special Actions.",
+  "Calculated Foresight": "This Hero gets three Passes each Turn, even if the player has more activations.",
+  "Negative Aura": "This Hero may not join other Units.",
+  "Psychic Manipulation": "While this Hero is on the battlefield, successful enemy reactivation Special Action rolls must be re-rolled; the new result is final. The player may instead re-roll their own failed rolls for the same Special Actions.",
+  "Death Ray": "Targets must re-roll successful Saves against this weapon.",
+  "Command": "This Hero may take Officer Special Actions to reactivate or rearm friendly troops.",
+  "Abyss General": "When joined to an HQ Squad, roll one additional die for an Officer Special Action. A reactivated friendly Unit may both March and Attack.",
+  "Killing Instinct": "This model resolves its Close-Combat Attacks before the target does.",
+  "Deep Chant": "Once per Turn, choose a valid friendly Creature within Range 3 and roll one die. On a success, it may be reactivated.",
+  "Offering Rite": "Special skill. When joined to a Unit with Abyss Choir, this Hero may eliminate one friendly Cultist in its Unit or adjacent to it. Choose either March Move and Attack, or Move and Sustained Attack, then roll one additional die: if Abyss Choir succeeds, the Creature performs the chosen combination.",
+  "Mastery": "This weapon also hits on the special result shown on the card. Does not apply to joined Units.",
+  "Binding": "When this weapon scores at least one hit, place a Stunned token on the target Unit.",
+  "Ravenous": "Each time this Hero inflicts 1 Damage on an Infantry Unit or Hero in Close Combat, it heals 1 Health.",
+  "Fervor": "This Hero is immune to Suppression. Applies to the Unit it joins.",
+  "Cultist Command": "This Unit may take Special Actions with its Officer, Medic or Mechanic on Cultist Units.",
+  "Abyss Choir": "Once per Turn, choose a valid friendly Creature within Range 6 and roll one die. On a success, it may be reactivated.",
+  "Blast": "Targets hit by this weapon do not benefit from Cover Saves.",
+  "Radiant Tongue": "When a model suffers Damage from this weapon, it may not use Skills that allow it to cancel, ignore, reduce, or transfer that Damage. Normal Save rolls are not modified by this Skill."
  }
 }
